@@ -25,7 +25,7 @@ An end-to-end AI-powered recruiting system that sources, screens, and qualifies 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-recruiting-pipeline.git
+git clone https://github.com/armaankhatri1/ai-recruiting-pipeline.git
 cd ai-recruiting-pipeline
 npm install
 ```
